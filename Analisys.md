@@ -23,7 +23,7 @@ In the same way we can establish a seasonal filter and observe the behaviour of 
 
 ###### All Products >
 
-![image1](https://github.com/chema-mengibar/northern-ireland-medical-report/tree/master/boards/_images/widgets/widget_product_cp_00.png)
+<img src="./_images/widgets/widget_product_cp_00.png" width="75%">
 
 ###### Products related to gluten >
 
